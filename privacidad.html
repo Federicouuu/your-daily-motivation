@@ -1,1 +1,283 @@
-aca lleva codigo
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad · Your Daily Motivation</title>
+  <style>
+    :root {
+      --bg: #0A0A0A;
+      --card: #161616;
+      --accent: #D7AA00;
+      --text: #F2F2F7;
+      --muted: #A1A1AA;
+      --border: rgba(215, 170, 0, 0.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      padding: 24px 16px 60px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(215, 170, 0, 0.12);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .lang-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 16.5px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: #D4D4D8;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Your Daily Motivation</div>
+      <h1 id="page-title">Política de Privacidad</h1>
+      <div class="updated" id="page-updated">Última actualización: Diciembre de 2026</div>
+      <div class="lang-bar">
+        <button class="lang-btn active" onclick="setLang('es', this)">Español</button>
+        <button class="lang-btn" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('pt', this)">Português</button>
+      </div>
+    </header>
+
+    <!-- ESPAÑOL -->
+    <div data-lang="es" class="visible">
+      <div class="card">
+        <h2>1. Información general</h2>
+        <p>En <strong>Your Daily Motivation</strong> respetamos tu privacidad y nos comprometemos a proteger tus datos personales. Esta Política de Privacidad explica qué información recopilamos, cómo la utilizamos y cuáles son tus derechos al utilizar nuestra aplicación móvil.</p>
+      </div>
+      <div class="card">
+        <h2>2. Datos que recopilamos y cómo se almacenan</h2>
+        <ul>
+          <li><strong>Uso sin cuenta (Modo local):</strong> Si utilizas la aplicación sin iniciar sesión, todas tus frases personalizadas, favoritos, frases ocultas, horarios de recordatorios y preferencias visuales se guardan exclusivamente en el almacenamiento local de tu dispositivo. No tenemos acceso a esa información.</li>
+          <li><strong>Respaldo opcional en la nube:</strong> Si decides crear una cuenta o iniciar sesión mediante <strong>Google Sign-In</strong> o <strong>correo electrónico y contraseña</strong>, almacenamos tu dirección de correo electrónico, nombre de perfil y una copia de seguridad de tus frases, favoritos y ajustes en los servidores seguros de <strong>Google Firebase (Firebase Authentication y Cloud Firestore)</strong> únicamente para mantener tu cuenta sincronizada entre dispositivos o tras reinstalar la app.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>3. Uso de la información</h2>
+        <p>Utilizamos la información recopilada exclusivamente para:</p>
+        <ul>
+          <li>Proporcionar y sincronizar tu copia de seguridad personal en la nube.</li>
+          <li>Gestionar la autenticación de tu cuenta y enviarte correos solicitados por ti (como enlaces para restablecer tu contraseña).</li>
+          <li>Responder a tus consultas enviadas a nuestro equipo de soporte.</li>
+        </ul>
+        <p><strong>Nunca vendemos, alquilamos ni compartimos tus datos personales con terceros con fines publicitarios o comerciales.</strong></p>
+      </div>
+      <div class="card">
+        <h2>4. Notificaciones y permisos del dispositivo</h2>
+        <p>La aplicación solicita permisos de notificaciones y alarmas exactas del sistema únicamente para entregarte frases motivacionales y los recordatorios que tú mismo configuras dentro de la aplicación.</p>
+      </div>
+      <div class="card">
+        <h2>5. Seguridad de los datos</h2>
+        <p>Toda la comunicación entre la aplicación y los servidores de Google Firebase se realiza mediante cifrado seguro en tránsito (HTTPS/TLS), y las credenciales de acceso son gestionadas directamente por los estándares de seguridad de Google Firebase Authentication.</p>
+      </div>
+      <div class="card">
+        <h2>6. Tus derechos y eliminación de cuenta</h2>
+        <p>Puedes cerrar sesión en cualquier momento desde la sección <strong>Ajustes</strong> de la aplicación. Si deseas solicitar la eliminación definitiva de tu cuenta y de todos tus datos respaldados en la nube, escríbenos a <a href="mailto:support.yourdailymotivation@gmail.com">support.yourdailymotivation@gmail.com</a> desde el correo asociado a tu cuenta y procesaremos tu solicitud a la brevedad.</p>
+      </div>
+      <div class="card">
+        <h2>7. Privacidad de menores</h2>
+        <p>Nuestra aplicación no está dirigida a menores de 13 años y no recopilamos intencionalmente información personal de niños.</p>
+      </div>
+      <div class="card">
+        <h2>8. Contacto</h2>
+        <p>Si tienes preguntas sobre esta Política de Privacidad, puedes contactarnos en: <a href="mailto:support.yourdailymotivation@gmail.com">support.yourdailymotivation@gmail.com</a></p>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <div class="card">
+        <h2>1. Overview</h2>
+        <p>At <strong>Your Daily Motivation</strong>, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains what data we collect, how we use it, and your rights when using our mobile application.</p>
+      </div>
+      <div class="card">
+        <h2>2. Data We Collect & How It Is Stored</h2>
+        <ul>
+          <li><strong>Guest / Local Mode:</strong> If you use the app without signing in, all your custom quotes, favorites, hidden quotes, reminder schedules, and visual preferences are stored exclusively on your device's internal storage. We do not have access to this data.</li>
+          <li><strong>Optional Cloud Backup:</strong> If you choose to create an account or sign in using <strong>Google Sign-In</strong> or <strong>email and password</strong>, we store your email address, display name, and a backup of your quotes, favorites, and settings on <strong>Google Firebase (Firebase Authentication & Cloud Firestore)</strong> solely to keep your account synced across devices or after reinstalling the app.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>3. How We Use Information</h2>
+        <p>We use your information strictly to:</p>
+        <ul>
+          <li>Provide and synchronize your personal cloud backup.</li>
+          <li>Authenticate your account and send transactional emails requested by you (such as password reset links).</li>
+          <li>Respond to support inquiries sent by you.</li>
+        </ul>
+        <p><strong>We never sell, rent, or share your personal data with third parties for advertising or marketing purposes.</strong></p>
+      </div>
+      <div class="card">
+        <h2>4. Notifications & Device Permissions</h2>
+        <p>The app requests notification and exact alarm permissions solely to deliver motivational quotes and reminders at the times you configure.</p>
+      </div>
+      <div class="card">
+        <h2>5. Data Security</h2>
+        <p>All communication between the app and Google Firebase servers is encrypted in transit (HTTPS/TLS), and authentication credentials are handled directly by Google Firebase Authentication security standards.</p>
+      </div>
+      <div class="card">
+        <h2>6. Your Rights & Account Deletion</h2>
+        <p>You can sign out at any time from the <strong>Settings</strong> screen. If you wish to permanently delete your account and all cloud backup data, email us at <a href="mailto:support.yourdailymotivation@gmail.com">support.yourdailymotivation@gmail.com</a> from your registered email address and we will process your deletion request promptly.</p>
+      </div>
+      <div class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>Our application is not directed to children under the age of 13, and we do not knowingly collect personal information from children.</p>
+      </div>
+      <div class="card">
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:support.yourdailymotivation@gmail.com">support.yourdailymotivation@gmail.com</a></p>
+      </div>
+    </div>
+
+    <!-- PORTUGUÊS -->
+    <div data-lang="pt">
+      <div class="card">
+        <h2>1. Informações gerais</h2>
+        <p>No <strong>Your Daily Motivation</strong>, respeitamos a sua privacidade e estamos comprometidos em proteger os seus dados pessoais. Esta Política de Privacidade explica quais informações coletamos, como as utilizamos e quais são os seus direitos ao usar nosso aplicativo.</p>
+      </div>
+      <div class="card">
+        <h2>2. Dados coletados e armazenamento</h2>
+        <ul>
+          <li><strong>Uso sem conta (Modo local):</strong> Se você usar o aplicativo sem fazer login, todas as suas frases personalizadas, favoritos, frases ocultas, horários de lembretes e preferências visuais ficam salvos exclusivamente no armazenamento interno do seu dispositivo. Não temos acesso a esses dados.</li>
+          <li><strong>Backup opcional na nuvem:</strong> Se você optar por criar uma conta ou entrar com <strong>Google Sign-In</strong> ou <strong>e-mail e senha</strong>, armazenamos seu e-mail, nome de perfil e um backup de suas frases, favoritos e configurações nos servidores seguros do <strong>Google Firebase (Firebase Authentication e Cloud Firestore)</strong> apenas para manter sua conta sincronizada entre dispositivos ou após reinstalar o app.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>3. Uso das informações</h2>
+        <p>Utilizamos as informações coletadas exclusivamente para:</p>
+        <ul>
+          <li>Fornecer e sincronizar seu backup pessoal na nuvem.</li>
+          <li>Autenticar sua conta e enviar e-mails solicitados por você (como links para redefinição de senha).</li>
+          <li>Responder às suas solicitações enviadas ao suporte.</li>
+        </ul>
+        <p><strong>Nunca vendemos, alquilamos ou compartilhamos seus dados pessoais com terceiros para fins publicitários.</strong></p>
+      </div>
+      <div class="card">
+        <h2>4. Notificações e permissões</h2>
+        <p>O aplicativo solicita permissões de notificação e alarmes exatos apenas para entregar frases motivacionais e lembretes nos horários configurados por você.</p>
+      </div>
+      <div class="card">
+        <h2>5. Segurança dos dados</h2>
+        <p>Toda a comunicação entre o aplicativo e os servidores do Google Firebase ocorre com criptografia em trânsito (HTTPS/TLS), e as credenciais são protegidas pelo Google Firebase Authentication.</p>
+      </div>
+      <div class="card">
+        <h2>6. Seus direitos e exclusão de conta</h2>
+        <p>Você pode sair da sua conta a qualquer momento na tela de <strong>Ajustes</strong>. Para solicitar a exclusão definitiva da sua conta e de todos os dados salvos na nuvem, envie um e-mail para <a href="mailto:support.yourdailymotivation@gmail.com">support.yourdailymotivation@gmail.com</a> a partir do e-mail cadastrado.</p>
+      </div>
+      <div class="card">
+        <h2>7. Privacidade de menores</h2>
+        <p>Nosso aplicativo não é direcionado a menores de 13 anos e não coletamos intencionalmente dados de crianças.</p>
+      </div>
+      <div class="card">
+        <h2>8. Contato</h2>
+        <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato: <a href="mailto:support.yourdailymotivation@gmail.com">support.yourdailymotivation@gmail.com</a></p>
+      </div>
+    </div>
+
+    <footer>© 2026 Your Daily Motivation · All rights reserved.</footer>
+  </div>
+
+  <script>
+    const titles = {
+      es: ['Política de Privacidad', 'Última actualización: Diciembre de 2026'],
+      en: ['Privacy Policy', 'Last updated: December 2026'],
+      pt: ['Política de Privacidade', 'Última atualização: Dezembro de 2026']
+    };
+    function setLang(lang, btn) {
+      document.querySelectorAll('[data-lang]').forEach(el => el.classList.remove('visible'));
+      document.querySelector('[data-lang="' + lang + '"]').classList.add('visible');
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      document.getElementById('page-title').textContent = titles[lang][0];
+      document.getElementById('page-updated').textContent = titles[lang][1];
+    }
+    const navLang = (navigator.language || 'en').toLowerCase();
+    if (navLang.startsWith('es')) setLang('es', document.querySelectorAll('.lang-btn')[0]);
+    else if (navLang.startsWith('pt')) setLang('pt', document.querySelectorAll('.lang-btn')[2]);
+    else setLang('en', document.querySelectorAll('.lang-btn')[1]);
+  </script>
+</body>
+</html>
